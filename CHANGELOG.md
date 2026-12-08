@@ -5,6 +5,16 @@ then publishes the image `ghcr.io/revolutionized-iot2/riot2-homeassistant`.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-08
+
+- Fixed: updated to `RIoT2.Connector.Sdk` 2.5.1 (with `RIoT2.Core.Contracts` 2.5.1), which fixes
+  `LenientStringConverter` throwing `NotSupportedException` when deserializing templates that carry
+  `ValueSchema.Properties` (such as forecast schemas).
+
+## [1.1.0] - 2026-11-14
+
+- Changed: built on `RIoT2.Connector.Sdk` 2.4.2.
+
 ## [1.0.0] - 2026-11-03
 
 The first release ([I47](https://github.com/Revolutionized-IoT2/.github/blob/main/docs/increments/phase-3-4.md#i47-home-assistant-connector-m),
